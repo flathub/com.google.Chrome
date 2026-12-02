@@ -97,9 +97,9 @@ modules:
     sources:
       - type: extra-data
         # From https://dl.google.com/linux/chrome/deb/dists/stable/main/binary-amd64/Packages
-        url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_amd64.deb
-        sha256: a656b2db00a8cb7f13a1d754f6aad91f84014906452c6dfb7f3ead93035da03b
-        size: 152741120
+        url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.107-1_amd64.deb
+        sha256: fad824640cf22c30d0107952e4fa725da307e249e3401ffce67106e9229d6c78
+        size: 152350628
         filename: chrome.deb
         only-arches: [x86_64]
         x-checker-data:
@@ -111,9 +111,9 @@ modules:
           is-main-source: true
       - type: extra-data
         # From https://dl.google.com/linux/chrome/deb/dists/stable/main/binary-arm64/Packages
-        url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.88-1_arm64.deb
-        sha256: 6c7439981240ba7fb05c3534b4aa3ea3104ce388f300c2bbdf66884f8c554098
-        size: 142083448
+        url: https://dl.google.com/linux/chrome/deb/pool/main/g/google-chrome-stable/google-chrome-stable_158.0.8127.107-1_arm64.deb
+        sha256: 5219b93ae567c8ccc4e80626d1c5f959147222caee961b8efa6bd2f60f1b9fa5
+        size: 142290768
         filename: chrome.deb
         only-arches: [aarch64]
         x-checker-data:
