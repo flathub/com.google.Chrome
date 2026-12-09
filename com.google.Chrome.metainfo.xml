@@ -8,6 +8,7 @@
     <name>Google</name>
   </developer>
   <summary>The browser built to be yours</summary>
+  <summary xml:lang="tr">Size özel olarak tasarlanmış tarayıcı</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary</project_license>
   <url type="homepage">https://chrome.google.com/</url>
@@ -15,6 +16,7 @@
   <update_contact>rymg19_at_gmail.com</update_contact>
   <description>
     <p>Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.</p>
+  <p xml:lang="tr">Google Chrome; interneti daha hızlı, daha güvenli ve daha kolay hale getirmek için minimalist bir tasarımı gelişmiş teknolojiyle birleştiren bir tarayıcıdır.</p>
   </description>
   <screenshots>
     <screenshot type="default">
@@ -29,7 +31,7 @@
   </screenshots>
   <releases>
     <release version="159.0.8154.58-1" date="2026-12-08">
-      <description></description>
+      <description/>
     </release>
     <release version="158.0.8127.107-1" date="2026-12-02">
       <description/>
