@@ -28,8 +28,11 @@
     </screenshot>
   </screenshots>
   <releases>
-    <release version="159.0.8154.58-1" date="2026-12-08">
+    <release version="159.0.8154.107-1" date="2026-12-16">
       <description></description>
+    </release>
+    <release version="159.0.8154.58-1" date="2026-12-08">
+      <description/>
     </release>
     <release version="158.0.8127.107-1" date="2026-12-02">
       <description/>
