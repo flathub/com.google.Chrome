@@ -4,10 +4,13 @@
   <id>com.google.Chrome</id>
   <launchable type="desktop-id">com.google.Chrome.desktop</launchable>
   <name>Google Chrome</name>
+  <name xml:lang="fa">کروم گوگل</name>
   <developer id="com.google">
     <name>Google</name>
+    <name xml:lang="fa">گوگل</name>
   </developer>
   <summary>The browser built to be yours</summary>
+  <summary xml:lang="fa">مرورگری که برای شما ساخته شده</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary</project_license>
   <url type="homepage">https://chrome.google.com/</url>
@@ -15,6 +18,7 @@
   <update_contact>rymg19_at_gmail.com</update_contact>
   <description>
     <p>Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.</p>
+    <p xml:lang="fa">کروم گوگل مرورگری است که طرّاحی کمینه را با فناوری پیچیده ترکیب کرده تا وب را سریع‌تر، ایمن‌تر و آسان‌تر کند.</p>
   </description>
   <screenshots>
     <screenshot type="default">
