@@ -8,6 +8,7 @@
     <name>Google</name>
   </developer>
   <summary>The browser built to be yours</summary>
+  <summary xml:lang="uz">Aynan siz uçun yaratilgan brauzer</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>LicenseRef-proprietary</project_license>
   <url type="homepage">https://chrome.google.com/</url>
@@ -15,6 +16,7 @@
   <update_contact>rymg19_at_gmail.com</update_contact>
   <description>
     <p>Google Chrome is a browser that combines a minimal design with sophisticated technology to make the web faster, safer, and easier.</p>
+    <p xml:lang="uz">Google Chrome — sodda dizayn va ilğor texnologiyalarni uyğunlaştirgan brauzer. U internetda işlaşni yanada tezroq, xavfsizroq va qulayroq qiladi.</p>
   </description>
   <screenshots>
     <screenshot type="default">
